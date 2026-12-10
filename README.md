@@ -239,7 +239,19 @@ tests/                   negation-rule tests
 
 ## Citation
 
-To be added on publication.
+```
+@article{KIM2026,
+title = {Rethinking Zero-Shot Evaluation in Medical Imaging: Instance Uncertainty-Aware Training and Label-Exclusive Evaluation},
+journal = {Pattern Recognition Letters},
+year = {2026},
+issn = {0167-8655},
+doi = {https://doi.org/10.1016/j.patrec.2026.12.005},
+url = {https://www.sciencedirect.com/science/article/pii/S0167865526004733},
+author = {Keun Woo Kim and Mingyu Kim and Jemyoung Lee},
+keywords = {Zero-shot learning, Vision–language models, Uncertainty quantification, Chest radiography, Evaluation protocol},
+abstract = {Zero-shot learning using vision–language models (VLMs) has emerged as a promising approach for medical image classification, enabling recognition of unseen conditions without additional annotation. However, existing evaluations in medical imaging may expose target-label information during training, complicating the assessment of generalisation to labels excluded from task-specific supervision. In this work, we propose an instance uncertainty (IU)-aware training framework for zero-shot chest radiograph classification, together with the Protocol for Assessing Label-Exclusive zero-shoT Testing in mEdical imaging (PALETTE), a label-exclusive evaluation protocol for medical zero-shot learning. IU is estimated via latent-space clustering and incorporated into the training objective to reduce the contribution of structurally ambiguous samples during optimisation. Under PALETTE, the IU-aware model achieved the highest observed aggregate AUC across five random seeds and the highest mean AUC in 7 of 12 long-tailed pathologies compared with CheXzero and CXR-CML. Additional error analysis revealed heterogeneous zero-shot behaviours, including dependence on related seen concepts and limited discrimination of unseen subtypes. These findings highlight the importance of both training strategy and evaluation design when assessing zero-shot generalisation in medical imaging.}
+}
+```
 
 ## License
 
