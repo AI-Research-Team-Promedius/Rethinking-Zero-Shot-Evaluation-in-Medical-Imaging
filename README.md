@@ -240,10 +240,12 @@ tests/                   negation-rule tests
 ## Citation
 
 ```
-@article{KIM2026,
-title = {Rethinking Zero-Shot Evaluation in Medical Imaging: Instance Uncertainty-Aware Training and Label-Exclusive Evaluation},
+@article{KIM2027119,
+title = {Rethinking zero-shot evaluation in medical imaging: Instance uncertainty-aware training and label-exclusive evaluation},
 journal = {Pattern Recognition Letters},
-year = {2026},
+volume = {212},
+pages = {119-125},
+year = {2027},
 issn = {0167-8655},
 doi = {https://doi.org/10.1016/j.patrec.2026.12.005},
 url = {https://www.sciencedirect.com/science/article/pii/S0167865526004733},
